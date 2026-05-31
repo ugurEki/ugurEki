@@ -4,9 +4,9 @@
 
 ### AI & Data Enthusiast with a SAP Logistics Background
 
-[![💼 LinkedIn](https://img.shields.io/badge/💼_LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ugurekinci/)
-[![✍️ Medium](https://img.shields.io/badge/✍️_Medium-Articles-12100E?style=for-the-badge)](https://medium.com/@ugur.ekinci.edu)
-[![📬 Email](https://img.shields.io/badge/📬_Email-Contact-EA4335?style=for-the-badge)](mailto:ugur.ekinci.edu@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ugurekinci/)
+[![Medium](https://img.shields.io/badge/Medium-Articles-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@ugur.ekinci.edu)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ugur.ekinci.edu@gmail.com)
 
 </div>
 
