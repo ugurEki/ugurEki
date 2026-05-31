@@ -82,18 +82,6 @@ A data analysis practice project exploring cryptocurrency-related data and basic
 
 ---
 
-## 📈 GitHub Snapshot
-
-<div align="center">
-
-![Uğur's GitHub stats](https://github-readme-stats.vercel.app/api?username=ugurEki&show_icons=true&theme=default&hide_border=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ugurEki&layout=compact&hide_border=true)
-
-</div>
-
----
-
 ## 🚀 Current Goal
 
 My current goal is to grow into a stronger **Data Analyst / BI Analyst** profile while combining my SAP logistics experience with modern data and AI tools.
