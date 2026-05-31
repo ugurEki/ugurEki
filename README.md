@@ -4,17 +4,9 @@
 
 ### AI & Data Enthusiast with a SAP Logistics Background
 
-<a href="https://www.linkedin.com/in/ugurekinci/" target="_blank">
-  <img src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn" width="45" height="45"/>
-</a>
-&nbsp;&nbsp;
-<a href="https://medium.com/@ugur.ekinci.edu" target="_blank">
-  <img src="https://cdn.simpleicons.org/medium/000000" alt="Medium" width="45" height="45"/>
-</a>
-&nbsp;&nbsp;
-<a href="mailto:ugur.ekinci.edu@gmail.com" target="_blank">
-  <img src="https://cdn.simpleicons.org/gmail/EA4335" alt="Gmail" width="45" height="45"/>
-</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ugurekinci/)
+[![Medium](https://img.shields.io/badge/Medium-Articles-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@ugur.ekinci.edu)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ugur.ekinci.edu@gmail.com)
 
 </div>
 
