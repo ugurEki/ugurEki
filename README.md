@@ -4,10 +4,9 @@
 
 ### AI & Data Enthusiast with a SAP Logistics Background
 
-[![Read in Turkish](https://img.shields.io/badge/Read%20in-Turkish-red?style=for-the-badge)](README_TR.md)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ugurekinci/)
-[![Medium](https://img.shields.io/badge/Medium-Articles-black?style=for-the-badge&logo=medium)](https://medium.com/@ugur.ekinci.edu)
-[![Email](https://img.shields.io/badge/Email-Contact-orange?style=for-the-badge&logo=gmail)](mailto:ugur.ekinci.edu@gmail.com)
+[![💼 LinkedIn](https://img.shields.io/badge/💼_LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ugurekinci/)
+[![✍️ Medium](https://img.shields.io/badge/✍️_Medium-Articles-12100E?style=for-the-badge)](https://medium.com/@ugur.ekinci.edu)
+[![📬 Email](https://img.shields.io/badge/📬_Email-Contact-EA4335?style=for-the-badge)](mailto:ugur.ekinci.edu@gmail.com)
 
 </div>
 
@@ -112,9 +111,9 @@ I'm especially interested in projects where data can help answer questions like:
 
 I'm open to connecting for data analytics roles, freelance opportunities, collaboration, and AI/Data portfolio discussions.
 
-- LinkedIn: [linkedin.com/in/ugurekinci](https://www.linkedin.com/in/ugurekinci/)
-- Medium: [medium.com/@ugur.ekinci.edu](https://medium.com/@ugur.ekinci.edu)
-- Email: [ugur.ekinci.edu@gmail.com](mailto:ugur.ekinci.edu@gmail.com)
+- 💼 LinkedIn: [linkedin.com/in/ugurekinci](https://www.linkedin.com/in/ugurekinci/)
+- ✍️ Medium: [medium.com/@ugur.ekinci.edu](https://medium.com/@ugur.ekinci.edu)
+- 📬 Email: [ugur.ekinci.edu@gmail.com](mailto:ugur.ekinci.edu@gmail.com)
 
 ---
 
